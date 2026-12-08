@@ -1,14 +1,14 @@
 {
   "fonte": "ANP, Levantamento de Preços de Combustíveis (LPC)",
   "sintetico": false,
-  "gerado_em": "2026-11-19T12:35:14+00:00",
+  "gerado_em": "2026-12-08T01:10:21+00:00",
   "periodo": {
     "inicio": "2024-01-01",
-    "fim": "2026-10-30"
+    "fim": "2026-11-30"
   },
-  "semana_referencia": "2026-10-25",
-  "n_coletas": 2418873,
-  "n_postos": 13258,
+  "semana_referencia": "2026-11-29",
+  "n_coletas": 2495330,
+  "n_postos": 13280,
   "n_municipios": 462,
   "arquivos": [
     "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsas/ca/ca-2024-01.zip",
@@ -23,14 +23,16 @@
     "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/09-dados-abertos-precos-2026-09-diesel-gnv.csv",
     "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/09-dados-abertos-precos-2026-09-gasolina-etanol.csv",
     "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/10-diesel-gnv.csv",
-    "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/10-gasolina-etanol.csv"
+    "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/10-gasolina-etanol.csv",
+    "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/11-diesel-gnv.csv",
+    "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/dsan/2026/11-gasolina-etanol.csv"
   ],
   "tabelas": {
-    "semanal": 23255,
-    "postos": 22867,
-    "municipios": 2026,
+    "semanal": 24029,
+    "postos": 21941,
+    "municipios": 2013,
     "bandeiras": 139,
-    "paridade_uf": 3970,
+    "paridade_uf": 4102,
     "paridade_municipios": 397
   }
 }
